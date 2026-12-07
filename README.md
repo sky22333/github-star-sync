@@ -2,15 +2,15 @@
 
 # 星标整理和分类
 
-> 根据[config.toml](config.toml)文件中的配置自动生成的数据 · 2026-11-30 07:18 · 1 个账号 · 共 **337** 个星标
+> 根据[config.toml](config.toml)文件中的配置自动生成的数据 · 2026-12-07 07:15 · 1 个账号 · 共 **342** 个星标
 
 ## 目录
 
-- [用户 · @sky22333](#user-sky22333)（337）
-  - [Android](#sky22333-android)（54）
+- [用户 · @sky22333](#user-sky22333)（342）
+  - [Android](#sky22333-android)（55）
   - [Rust](#sky22333-rust)（31）
   - [Golang](#sky22333-golang)（29）
-  - [TypeScript](#sky22333-typescript)（24）
+  - [TypeScript](#sky22333-typescript)（25）
   - [Go](#sky22333-go)（23）
   - [JavaScript](#sky22333-javascript)（20）
   - [Python](#sky22333-python)（20）
@@ -28,16 +28,16 @@
   - [Flutter](#sky22333-flutter)（5）
   - [Hacktoberfest](#sky22333-hacktoberfest)（5）
   - [CSS](#sky22333-css)（3）
+  - [PowerShell](#sky22333-powershell)（3）
   - [Windows](#sky22333-windows)（3）
   - [Zig](#sky22333-zig)（3）
   - [Docker](#sky22333-docker)（2）
-  - [PowerShell](#sky22333-powershell)（2）
   - [Vue](#sky22333-vue)（2）
   - [Java](#sky22333-java)（1）
   - [Markdown](#sky22333-markdown)（1）
   - [Objective-C](#sky22333-objective-c)（1）
   - [Svelte](#sky22333-svelte)（1）
-  - [其他](#sky22333-51764ed6)（12）
+  - [其他](#sky22333-51764ed6)（14）
 
 ---
 
@@ -51,59 +51,60 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | :books: 免费的计算机编程类中文书籍，欢迎投稿 | — | 119.7k |
-| [termux/termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS extendible by variety of packages. | Java | 66.0k |
-| [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | A libre lightweight streaming front-end for Android. | Java | 41.0k |
+| [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | :books: 免费的计算机编程类中文书籍，欢迎投稿 | — | 119.8k |
+| [termux/termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS extendible by variety of packages. | Java | 66.5k |
+| [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | A libre lightweight streaming front-end for Android. | Java | 41.3k |
 | [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) | Fullstack app framework for web, desktop, and mobile. | Rust | 40.0k |
-| [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | Browse media content with your own rules on Android TV | Java | 36.8k |
+| [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | Browse media content with your own rules on Android TV | Java | 37.0k |
 | [airbnb/lottie-android](https://github.com/airbnb/lottie-android) | Render After Effects animations natively on Android and iOS, Web, and React Native | Java | 35.8k |
 | [Trinea/android-open-project](https://github.com/Trinea/android-open-project) | A categorized collection of Android Open Source Projects,  More powerful web version: | — | 31.8k |
-| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 🦭 Video/Audio Downloader for Android, based on yt-dlp | Kotlin | 31.2k |
-| [youhunwl/TVAPP](https://github.com/youhunwl/TVAPP) | 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。 | JavaScript | 29.8k |
-| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. | Go | 28.2k |
-| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | Get Android app updates straight from the source. | Dart | 22.1k |
+| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 🦭 Video/Audio Downloader for Android, based on yt-dlp | Kotlin | 31.4k |
+| [youhunwl/TVAPP](https://github.com/youhunwl/TVAPP) | 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。 | JavaScript | 30.5k |
+| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. | Go | 29.1k |
+| [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | Get Android app updates straight from the source. | Dart | 22.4k |
 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support | Java | 21.5k |
-| [tiann/KernelSU](https://github.com/tiann/KernelSU) | A Kernel based root solution for Android | Kotlin | 21.2k |
+| [tiann/KernelSU](https://github.com/tiann/KernelSU) | A Kernel based root solution for Android | Kotlin | 21.5k |
 | [ionic-team/capacitor](https://github.com/ionic-team/capacitor) | Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web ⚡️ | TypeScript | 17.2k |
-| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages | C++ | 16.3k |
-| [budtmo/docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported, video recording, mcp server and AI-agent | Python | 16.2k |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages | C++ | 16.5k |
+| [budtmo/docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported, video recording, mcp server and AI-agent | Python | 16.3k |
+| [microg/GmsCore](https://github.com/microg/GmsCore) | Free implementation of Play Services | Java | 15.6k |
 | [gojue/ecapture](https://github.com/gojue/ecapture) | Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm64 and loong64. | C | 15.6k |
-| [microg/GmsCore](https://github.com/microg/GmsCore) | Free implementation of Play Services | Java | 15.5k |
 | [microsoft/fluentui-system-icons](https://github.com/microsoft/fluentui-system-icons) | Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft. | HTML | 11.0k |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | Production ready toolkit to run AI locally | C++ | 10.4k |
 | [droidrun/mobilerun](https://github.com/droidrun/mobilerun) | Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖 | Python | 10.2k |
 | [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent) | Mobile-Agent: The Powerful GUI Agent Family | Python | 9.4k |
-| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | ServerBox - high performance server toolbox app & server written in Flutter & Rust. | Dart | 9.1k |
+| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | ServerBox - high performance server toolbox app & server written in Flutter & Rust. | Dart | 9.2k |
 | [kivy/python-for-android](https://github.com/kivy/python-for-android) | Turn your Python application into an Android APK | Python | 9.0k |
 | [LibChecker/LibChecker](https://github.com/LibChecker/LibChecker) | An app to view libraries used in apps in your device. | Kotlin | 7.4k |
 | [getActivity/XXPermissions](https://github.com/getActivity/XXPermissions) | Android Permissions Framework, Adapt to Android 17 | Java | 6.8k |
 | [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway) | The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible. | Kotlin | 6.1k |
-| [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | A Flutter LLM Chat Client. Support Mobile & Desktop. | Dart | 4.8k |
+| [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | A Flutter LLM Chat Client. Support Mobile & Desktop. | Dart | 4.9k |
 | [DeviceFarmer/stf](https://github.com/DeviceFarmer/stf) | Control and manage Android devices from your browser. | TypeScript | 4.7k |
 | [mikepenz/AboutLibraries](https://github.com/mikepenz/AboutLibraries) | AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and provides easy to integrate UI components for Android and Compose Multiplatform environments | Kotlin | 4.5k |
-| [Cateners/tiny_container](https://github.com/Cateners/tiny_container) | Click-to-run debian 13 with desktop environment on android! | Kotlin | 4.4k |
-| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | An application to write OS images to USB drives, on Android, no root required. | Kotlin | 3.7k |
+| [Cateners/tiny_container](https://github.com/Cateners/tiny_container) | Click-to-run debian 13 with desktop environment on android! | Kotlin | 4.5k |
+| [etchdroid/etchdroid](https://github.com/etchdroid/etchdroid) | An application to write OS images to USB drives and more, on Android, no root required. | Kotlin | 3.7k |
 | [Tencent-TDS/KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI) | A Kotlin Multiplatform UI framework from Tencent TDS — high-performance, one codebase for six platforms, with dynamic delivery. | Kotlin | 3.7k |
 | [androidx/media](https://github.com/androidx/media) | Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android | Java | 3.1k |
 | [pedroSG94/RootEncoder](https://github.com/pedroSG94/RootEncoder) | RootEncoder for Android (rtmp-rtsp-stream-client-java) is a stream encoder to push video/audio to media servers using protocols RTMP, RTSP, SRT and UDP with all code written in Java/Kotlin | Kotlin | 3.1k |
 | [heiher/hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) | A lightweight, fast and reliable tun2socks | C | 2.1k |
-| [mitschud/DirtyFrag](https://github.com/mitschud/DirtyFrag) | Ephemeral root via the CVE-2026-43284 page-cache exploit | Java | 1.6k |
+| [mitschud/DirtyFrag](https://github.com/mitschud/DirtyFrag) | Ephemeral root via the CVE-2026-43284 page-cache exploit | Java | 1.7k |
+| [AndroidCSOfficial/android-code-studio](https://github.com/AndroidCSOfficial/android-code-studio) | Android Code Studio is an IDE for Android to develop full featured Android apps. | Java | 1.5k |
 | [Rosemoe/sora-editor](https://github.com/Rosemoe/sora-editor) | A multifunctional Android code editor library. (aka CodeEditor) | Java | 1.5k |
+| [21stware/bowel](https://github.com/21stware/bowel) | Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server. | Go | 1.4k |
 | [appsfolder/livebridge](https://github.com/appsfolder/livebridge) | Level up your dynamic pill/island on Android | Dart | 1.2k |
 | [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure) | Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2 | Kotlin | 1.1k |
-| [21stware/bowel](https://github.com/21stware/bowel) | Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server. | Go | 1.0k |
-| [bbqsrc/cargo-ndk](https://github.com/bbqsrc/cargo-ndk) | Compile Rust projects with the Android NDK without hassle | Rust | 994 |
-| [jordond/MaterialKolor](https://github.com/jordond/MaterialKolor) | 🎨 Generate a dynamic Material3 color scheme from a seed color | Kotlin | 978 |
-| [harmony-on-android/HOA](https://github.com/harmony-on-android/HOA) | Run OpenHarmony hap on Android | Kotlin | 832 |
-| [sky22333/skyadb](https://github.com/sky22333/skyadb) | Android 上的 adb 助手，可以很方便的管理安卓手机、平板、电视和盒子。支持AI控制。 | Kotlin | 807 |
+| [bbqsrc/cargo-ndk](https://github.com/bbqsrc/cargo-ndk) | Compile Rust projects with the Android NDK without hassle | Rust | 995 |
+| [jordond/MaterialKolor](https://github.com/jordond/MaterialKolor) | 🎨 Generate a dynamic Material3 color scheme from a seed color | Kotlin | 985 |
+| [harmony-on-android/HOA](https://github.com/harmony-on-android/HOA) | Run OpenHarmony hap on Android | Kotlin | 838 |
+| [sky22333/skyadb](https://github.com/sky22333/skyadb) | Android 上的 adb 助手，可以很方便的管理安卓手机、平板、电视和盒子。支持AI控制。 | Kotlin | 832 |
 | [Joker-x-dev/CoolMallKotlin](https://github.com/Joker-x-dev/CoolMallKotlin) | Full‑Featured Android Compose App Framework • Kotlin, MVVM, Navigation, Networking, Storage & Modular Architecture for Real‑World Projects | Kotlin | 757 |
-| [knoop7/Ava-Pro](https://github.com/knoop7/Ava-Pro) | Ava turns any Android 5+ device into a voice-first Home Assistant kiosk. Native C++ under the hood, so a 10-year-old tablet still listens, talks, and runs the house - with AirPlay-grade audio in every room, all in sync. | Kotlin | 607 |
-| [biplobsd/running_services_monitor](https://github.com/biplobsd/running_services_monitor) | Monitor running services on your Android device. With a clean and intuitive interface, you can easily view system and user apps, check their status efficiently. | Dart | 493 |
-| [GPLaider/Ventoid](https://github.com/GPLaider/Ventoid) | Android OTG Ventoy-style USB writer - GPL-3.0-only, ad-free, available on F-Droid | Kotlin | 482 |
-| [cocool97/adb_client](https://github.com/cocool97/adb_client) | Rust & Python ADB (Android Debug Bridge) client library | Rust | 407 |
-| [mthli/appine](https://github.com/mthli/appine) | Run Linux on Android 🤖 | Rust | 288 |
+| [knoop7/Ava-Pro](https://github.com/knoop7/Ava-Pro) | Ava turns any Android 5+ device into a voice-first Home Assistant kiosk. Native C++ under the hood, so a 10-year-old tablet still listens, talks, and runs the house - with AirPlay-grade audio in every room, all in sync. | Kotlin | 617 |
+| [biplobsd/running_services_monitor](https://github.com/biplobsd/running_services_monitor) | Monitor running services on your Android device. With a clean and intuitive interface, you can easily view system and user apps, check their status efficiently. | Dart | 497 |
+| [GPLaider/Ventoid](https://github.com/GPLaider/Ventoid) | Android OTG Ventoy-style USB writer - GPL-3.0-only, ad-free, available on F-Droid | Kotlin | 491 |
+| [cocool97/adb_client](https://github.com/cocool97/adb_client) | Rust & Python ADB (Android Debug Bridge) client library | Rust | 409 |
+| [mthli/appine](https://github.com/mthli/appine) | Run Linux on Android 🤖 | Rust | 309 |
+| [NEORUAA/Glasmio](https://github.com/NEORUAA/Glasmio) | A Jetpack Compose UI framework bringing a faithful 1:1 recreation of iOS 27 Liquid Glass, animations, controls, and interactions to Android. | Kotlin | 211 |
 | [sk3llo/ffmpeg_kit_flutter](https://github.com/sk3llo/ffmpeg_kit_flutter) | Fork of the original FFmpeg Kit library to work with Android V2 bindings and Flutter 3+ | C | 184 |
-| [NEORUAA/Glasmio](https://github.com/NEORUAA/Glasmio) | A Jetpack Compose UI framework bringing a faithful 1:1 recreation of iOS 27 Liquid Glass, animations, controls, and interactions to Android. | Kotlin | 173 |
 | [codenameakshay/secure_content](https://github.com/codenameakshay/secure_content) | Protect your app from screenshots, screen recording & on recent apps screen. Necessary for bank/payment/security apps. Works for both Android & iOS, and is in development. | Dart | 10 |
 
 ### Rust
@@ -112,37 +113,37 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [tw93/Pake](https://github.com/tw93/Pake) | Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. | Rust | 64.1k |
-| [atuinsh/atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | Rust | 32.7k |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. \| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 | Rust | 31.9k |
+| [tw93/Pake](https://github.com/tw93/Pake) | Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. | Rust | 64.3k |
+| [atuinsh/atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | Rust | 32.9k |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. \| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 | Rust | 32.6k |
 | [sunface/rust-course](https://github.com/sunface/rust-course) | 什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book | Rust | 31.2k |
-| [tursodatabase/turso](https://github.com/tursodatabase/turso) | A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases. | Rust | 25.4k |
+| [tursodatabase/turso](https://github.com/tursodatabase/turso) | A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases. | Rust | 25.5k |
 | [slint-ui/slint](https://github.com/slint-ui/slint) | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps. | Rust | 24.8k |
-| [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI components for building fantastic cross-platform desktop application by using GPUI. | Rust | 21.7k |
-| [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) | All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV). | Rust | 16.6k |
+| [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI components for building fantastic cross-platform desktop application by using GPUI. | Rust | 22.1k |
+| [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) | All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV). | Rust | 16.8k |
 | [sigoden/dufs](https://github.com/sigoden/dufs) | A file server that supports static serving, uploading, searching, accessing control, webdav... | Rust | 11.2k |
 | [shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) | A Rust port of shadowsocks | Rust | 11.0k |
 | [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa) | 🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS） | Vue | 7.9k |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil. | Rust | 7.4k |
-| [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance. | Rust | 6.4k |
-| [zerx-lab/FluxDown](https://github.com/zerx-lab/FluxDown) | Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。 | Rust | 6.1k |
+| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil. | Rust | 7.5k |
+| [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance. | Rust | 6.7k |
+| [zerx-lab/FluxDown](https://github.com/zerx-lab/FluxDown) | Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。 | Rust | 6.4k |
 | [telemt/telemt](https://github.com/telemt/telemt) | MTProxy for Telegram on Rust + Tokio | Rust | 5.8k |
 | [fzyzcjy/flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) | Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple. | Dart | 5.5k |
 | [mozilla/uniffi-rs](https://github.com/mozilla/uniffi-rs) | a multi-language bindings generator for rust | Rust | 5.2k |
-| [Chunyu33/light-c](https://github.com/Chunyu33/light-c) | A free, minimalist, lightweight, and high-performance C-drive cleanup tool. | Rust | 4.3k |
-| [harlanc/xiu](https://github.com/harlanc/xiu) | A simple,high performance and secure live media server in pure Rust (RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS).🦀 | Rust | 2.3k |
+| [Chunyu33/light-c](https://github.com/Chunyu33/light-c) | A free, minimalist, lightweight, and high-performance C-drive cleanup tool. | Rust | 4.5k |
+| [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) | Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once. | Rust | 2.5k |
+| [harlanc/xiu](https://github.com/harlanc/xiu) | A simple,high performance and secure live media server in pure Rust (SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS).🦀 | Rust | 2.3k |
 | [tauri-apps/tao](https://github.com/tauri-apps/tao) | The TAO of cross-platform windowing. A library in Rust built for Tauri. | Rust | 2.2k |
-| [rustrak/rustrak](https://github.com/rustrak/rustrak) | Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. | Rust | 2.0k |
+| [rustrak/rustrak](https://github.com/rustrak/rustrak) | Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. | Rust | 2.1k |
 | [yituorou/meatshell](https://github.com/yituorou/meatshell) | A lightweight, low-memory SSH / terminal client  \|  一个轻量级、低内存占用的 SSH / 终端客户端 | Rust | 1.7k |
-| [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) | Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once. | Rust | 1.6k |
 | [tun2proxy/tun2proxy](https://github.com/tun2proxy/tun2proxy) | Tunnel (TUN) interface for SOCKS and HTTP proxies | Rust | 1.5k |
-| [monitor-probe/monitor](https://github.com/monitor-probe/monitor) | 用 Rust 写的轻量级服务器探针 (Rust + axum + SQLite) | Rust | 686 |
-| [wnzzer/rank-analysis](https://github.com/wnzzer/rank-analysis) | A League of Legends match history and performance analysis assistant built with Tauri 2 and Rust. Its innovative tagging system lets users instantly identify and analyze underperforming teammates, hard carries, and “passenger” players. | TypeScript | 481 |
-| [microsoft/rust-guidelines](https://github.com/microsoft/rust-guidelines) | Write idiomatic Rust that scales. | Rust | 235 |
+| [monitor-probe/monitor](https://github.com/monitor-probe/monitor) | 用 Rust 写的轻量级服务器探针 (Rust + axum + SQLite) | Rust | 730 |
+| [wnzzer/rank-analysis](https://github.com/wnzzer/rank-analysis) | A League of Legends match history and performance analysis assistant built with Tauri 2 and Rust. Its innovative tagging system lets users instantly identify and analyze underperforming teammates, hard carries, and “passenger” players. | Rust | 484 |
+| [microsoft/rust-guidelines](https://github.com/microsoft/rust-guidelines) | Write idiomatic Rust that scales. | Rust | 237 |
 | [alley-rs/lsar](https://github.com/alley-rs/lsar) | 直播解析图形化程序 | Rust | 220 |
 | [Kudaes/ADPT](https://github.com/Kudaes/ADPT) | DLL proxying for lazy people | Rust | 210 |
-| [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) | Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core. | TypeScript | 193 |
-| [rhythmcache/payload-dumper-rust](https://github.com/rhythmcache/payload-dumper-rust) | A cross platform CLI to dump Android OTA payload from URLs and Local files | Rust | 111 |
+| [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) | Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core. | Dart | 193 |
+| [rhythmcache/payload-dumper-rust](https://github.com/rhythmcache/payload-dumper-rust) | A cross platform CLI to dump Android OTA payload from URLs and Local files | Rust | 114 |
 
 ### Golang
 
@@ -150,18 +151,18 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [moby/moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | Go | 72.3k |
-| [rclone/rclone](https://github.com/rclone/rclone) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | Go | 61.4k |
-| [wailsapp/wails](https://github.com/wailsapp/wails) | Create beautiful applications using Go | Go | 37.2k |
+| [moby/moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | Go | 72.4k |
+| [rclone/rclone](https://github.com/rclone/rclone) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | Go | 61.6k |
+| [wailsapp/wails](https://github.com/wailsapp/wails) | Create beautiful applications using Go | Go | 37.3k |
 | [iawia002/lux](https://github.com/iawia002/lux) | 👾 Fast and simple video download library and CLI tool written in Go | Go | 31.9k |
-| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ | Go | 30.4k |
+| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ | Go | 30.5k |
 | [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) | 🌩 Self-hosted file management and sharing system, supports multiple storage providers | Go | 29.0k |
 | [gocolly/colly](https://github.com/gocolly/colly) | Elegant Scraper and Crawler Framework for Golang | Go | 25.6k |
-| [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) | Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams. | Go | 20.8k |
-| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | Database migrations. CLI and Golang library. | Go | 19.1k |
+| [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) | Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams. | Go | 20.9k |
+| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | Database migrations. CLI and Golang library. | Go | 19.2k |
 | [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) | Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools. | Go | 14.5k |
 | [rivo/tview](https://github.com/rivo/tview) | Terminal UI library with rich, interactive widgets — written in Golang | Go | 14.2k |
-| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | Style definitions for nice terminal layouts 👄 | Go | 12.1k |
+| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | Style definitions for nice terminal layouts 👄 | Go | 12.2k |
 | [go-resty/resty](https://github.com/go-resty/resty) | Simple HTTP, REST, and SSE client library for Go | Go | 11.8k |
 | [gwuhaolin/livego](https://github.com/gwuhaolin/livego) | live video streaming server in golang | Go | 10.2k |
 | [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | Go implementation of JSON Web Tokens (JWT). | Go | 9.3k |
@@ -171,14 +172,14 @@
 | [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) | A simple wake on lan web app written with SvelteKit, Go and PocketBase. | Go | 6.5k |
 | [go-pay/gopay](https://github.com/go-pay/gopay) | 微信、支付宝、抖音、通联支付、拉卡拉、PayPal、Apple 的Go版本SDK。【极简、易用的聚合支付SDK】 | Go | 5.8k |
 | [duke-git/lancet](https://github.com/duke-git/lancet) | A comprehensive, efficient, and reusable util function library of Go. | Go | 5.3k |
-| [ebitengine/purego](https://github.com/ebitengine/purego) | A library for calling C functions from Go without Cgo | Assembly | 4.1k |
+| [ebitengine/purego](https://github.com/ebitengine/purego) | A library for calling C functions from Go without Cgo | Assembly | 4.2k |
 | [ProudMuBai/GoFilm](https://github.com/ProudMuBai/GoFilm) | 多播放源自动采集在线影视网站 golang vue | Go | 2.5k |
 | [pelletier/go-toml](https://github.com/pelletier/go-toml) | Go library for the TOML file format | Go | 2.0k |
-| [glebarez/sqlite](https://github.com/glebarez/sqlite) | The pure-Go SQLite driver for GORM | Go | 879 |
+| [glebarez/sqlite](https://github.com/glebarez/sqlite) | The pure-Go SQLite driver for GORM | Go | 878 |
 | [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) | To help gophers generate QR Codes with customized styles, such as color, block size, block shape, and icon. | Go | 869 |
-| [ccding/go-stun](https://github.com/ccding/go-stun) | A go implementation of the STUN client (RFC 3489 and RFC 5389) | Go | 720 |
+| [ccding/go-stun](https://github.com/ccding/go-stun) | A go implementation of the STUN client (RFC 3489 and RFC 5389) | Go | 721 |
 | [blacknon/lssh](https://github.com/blacknon/lssh) | A terminal-native remote access suite for SSH, cloud inventories, provider-backed connectors, parallel commands, mux workspaces, file transfer, and monitoring. | Go | 332 |
-| [thongtech/go-legacy-win7](https://github.com/thongtech/go-legacy-win7) | Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus classic “go get” behaviour | Go | 278 |
+| [thongtech/go-legacy-win7](https://github.com/thongtech/go-legacy-win7) | Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus classic “go get” behaviour | Go | 280 |
 
 ### TypeScript
 
@@ -186,30 +187,31 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [iptv-org/iptv](https://github.com/iptv-org/iptv) | Collection of publicly available IPTV channels from all over the world | TypeScript | 144.9k |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. | TypeScript | 110.3k |
-| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | The easiest way to run WireGuard VPN + Web-based Admin UI. | TypeScript | 27.6k |
-| [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) | ActivityPub-federated video streaming platform using P2P directly in your web browser | TypeScript | 15.4k |
+| [iptv-org/iptv](https://github.com/iptv-org/iptv) | Collection of publicly available IPTV channels from all over the world | TypeScript | 146.0k |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. | TypeScript | 111.3k |
+| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | The easiest way to run WireGuard VPN + Web-based Admin UI. | TypeScript | 27.7k |
+| [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) | ActivityPub-federated video streaming platform using P2P directly in your web browser | TypeScript | 15.5k |
 | [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search. | TypeScript | 12.6k |
-| [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) | An app that brings language models directly to your phone. | TypeScript | 9.9k |
+| [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) | An app that brings language models directly to your phone. | TypeScript | 10.1k |
 | [mulaRahul/keyviz](https://github.com/mulaRahul/keyviz) | Keyviz is a free and open-source tool to visualize your keystrokes ⌨️ and 🖱️ mouse actions in real-time. | TypeScript | 9.8k |
+| [pithings/unkernel](https://github.com/pithings/unkernel) | A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. | TypeScript | 6.7k |
 | [lyc8503/UptimeFlare](https://github.com/lyc8503/UptimeFlare) | ✔ Free and serverless uptime monitoring / status page on Cloudflare Workers, with Geo-specific checks | TypeScript | 4.0k |
 | [journey-ad/Moe-Counter](https://github.com/journey-ad/Moe-Counter) | Moe counter badge with multiple themes! - 多种风格可选的萌萌计数器 | TypeScript | 3.2k |
 | [walinejs/waline](https://github.com/walinejs/waline) | 💬 A Simple, Safe Comment System | TypeScript | 3.2k |
 | [polywock/globalSpeed](https://github.com/polywock/globalSpeed) | Web extension to set a default speed for video and audio | TypeScript | 2.9k |
-| [vercel/workflow](https://github.com/vercel/workflow) | Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript | TypeScript | 2.5k |
+| [vercel/workflow](https://github.com/vercel/workflow) | Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript | TypeScript | 2.6k |
 | [siriwatknp/mui-treasury](https://github.com/siriwatknp/mui-treasury) | A collection of ready-to-use components based on Material-UI | TypeScript | 2.4k |
 | [daeuniverse/daed ⌁](https://github.com/daeuniverse/daed) | daed, A modern web dashboard for dae. | TypeScript | 2.0k |
 | [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | A field guide to the visual & copy tics of AI-generated products — and an Agent Skill that scans your project and strips them out. https://killaislop.com | TypeScript | 1.5k |
 | [iluobei/miaomiaowu](https://github.com/iluobei/miaomiaowu) | Clash配置订阅管理工具，支持节点管理、生成订阅、导入外部订阅节点、聚合流量、聚合订阅等功能。 | TypeScript | 1.2k |
 | [hacxy/l2d-widget](https://github.com/hacxy/l2d-widget) | Drop a Live2D character onto any web page. One function call, zero framework dependencies. | TypeScript | 656 |
-| [newbietan/CloudSSH](https://github.com/newbietan/CloudSSH) | Serverless Web SSH client built on Cloudflare Workers with a pure TypeScript SSH stack, multi-session terminals, SFTP file management, and an AI operations assistant. 基于 Cloudflare Workers 的无服务器 Web SSH 客户端，支持多会话终端、SFTP 文件管理与 AI 运维助手。 | TypeScript | 533 |
+| [newbietan/CloudSSH](https://github.com/newbietan/CloudSSH) | Serverless Web SSH client built on Cloudflare Workers with a pure TypeScript SSH stack, multi-session terminals, SFTP file management, and an AI operations assistant. 基于 Cloudflare Workers 的无服务器 Web SSH 客户端，支持多会话终端、SFTP 文件管理与 AI 运维助手。 | TypeScript | 545 |
 | [vercel-labs/mdxg](https://github.com/vercel-labs/mdxg) | Spec for markdown presentation and interaction | TypeScript | 363 |
 | [lxchapu/astro-gyoza](https://github.com/lxchapu/astro-gyoza) | A simple and cute static blog template built with Astro and React.🥟🥟🥟 | TypeScript | 315 |
 | [Dolov/chrome-best-cookier](https://github.com/Dolov/chrome-best-cookier) | Easily manage your cookies. | TypeScript | 300 |
-| [tuyuritio/astro-theme-thought-lite](https://github.com/tuyuritio/astro-theme-thought-lite) | A modern Astro theme, focused on content creation. | TypeScript | 168 |
+| [tuyuritio/astro-theme-thought-lite](https://github.com/tuyuritio/astro-theme-thought-lite) | A modern Astro theme, focused on content creation. | TypeScript | 169 |
 | [mskatoni/ni-mail](https://github.com/mskatoni/ni-mail) | 极简 Cloudflare Worker，接收私人域名邮件并提供 HTTP API 读取 | TypeScript | 85 |
-| [GMWalletApp/gmshop-edge](https://github.com/GMWalletApp/gmshop-edge) | Demo username and password: root@example.com | TypeScript | 80 |
+| [GMWalletApp/gmshop-edge](https://github.com/GMWalletApp/gmshop-edge) | Demo username and password: root@example.com | TypeScript | 82 |
 
 ### Go
 
@@ -217,28 +219,28 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) | Go | 51.0k |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 | Go | 46.8k |
+| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) | Go | 51.3k |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 | Go | 47.1k |
 | [spf13/viper](https://github.com/spf13/viper) | Go configuration with fangs | Go | 30.6k |
 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity | Go | 30.2k |
-| [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList) | A new AList Fork to Anti Trust Crisis | Go | 25.9k |
+| [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList) | A new AList Fork to Anti Trust Crisis | Go | 26.0k |
 | [go-task/task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | Go | 16.4k |
-| [cloudwego/eino](https://github.com/cloudwego/eino) | The ultimate LLM/AI application development framework in Go. | Go | 13.7k |
-| [komari-monitor/komari](https://github.com/komari-monitor/komari) | A simple server monitor tool. | Go | 7.4k |
-| [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | Go | 7.2k |
+| [cloudwego/eino](https://github.com/cloudwego/eino) | The ultimate LLM/AI application development framework in Go. | Go | 13.8k |
+| [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | Go | 7.7k |
+| [komari-monitor/komari](https://github.com/komari-monitor/komari) | A simple server monitor tool. | Go | 7.5k |
 | [markbates/goth](https://github.com/markbates/goth) | Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications. | Go | 6.6k |
 | [tucnak/telebot](https://github.com/tucnak/telebot) | Telebot is a Telegram bot framework in Go. | Go | 4.7k |
 | [aarondl/authboss](https://github.com/aarondl/authboss) | The boss of http auth. | Go | 4.2k |
 | [GMWalletApp/epusdt](https://github.com/GMWalletApp/epusdt) | 开源优雅的跨平台收款网关 GM Pay(formerly known as EPUSDT) | Go | 4.0k |
-| [Resinat/Resin](https://github.com/Resinat/Resin) | A high-performance proxy pool gateway. Turn massive proxy subscriptions into a stable, smart, and observable network with sticky sessions. | Go | 2.8k |
+| [Resinat/Resin](https://github.com/Resinat/Resin) | A high-performance proxy pool gateway. Turn massive proxy subscriptions into a stable, smart, and observable network with sticky sessions. | Go | 2.9k |
 | [Jinnrry/PMail](https://github.com/Jinnrry/PMail) | Private EMail Server | Go | 2.5k |
-| [langhuihui/monibuca](https://github.com/langhuihui/monibuca) | 🧩 Monibuca is a Modularized, Extensible framework for building Streaming Server | Go | 2.4k |
 | [v03413/BEpusdt](https://github.com/v03413/BEpusdt) | 一款更好用的个人加密货币收款网关 | Go | 2.4k |
+| [langhuihui/monibuca](https://github.com/langhuihui/monibuca) | 🧩 Monibuca is a Modularized, Extensible framework for building Streaming Server | Go | 2.4k |
 | [koho/frpmgr](https://github.com/koho/frpmgr) | A user-friendly desktop GUI client for FRP on Windows. | Go | 2.1k |
-| [dujiao-next/dujiao-next](https://github.com/dujiao-next/dujiao-next) | Dujiao-Next | Go | 1.9k |
-| [shtorm-7/sing-box-extended](https://github.com/shtorm-7/sing-box-extended) | The universal proxy platform | Go | 609 |
-| [qtgolang/SunnyNet](https://github.com/qtgolang/SunnyNet) | SunnyNet网络中间件 | Go | 591 |
-| [jwwsjlm/douyinLive](https://github.com/jwwsjlm/douyinLive) | 抖音弹幕抓取 | Go | 569 |
+| [dujiao-next/dujiao-next](https://github.com/dujiao-next/dujiao-next) | Dujiao-Next | Go | 2.0k |
+| [shtorm-7/sing-box-extended](https://github.com/shtorm-7/sing-box-extended) | The universal proxy platform | Go | 613 |
+| [qtgolang/SunnyNet](https://github.com/qtgolang/SunnyNet) | SunnyNet网络中间件 | Go | 590 |
+| [jwwsjlm/douyinLive](https://github.com/jwwsjlm/douyinLive) | 抖音弹幕抓取 | Go | 584 |
 | [bestnite/sub2sing-box](https://github.com/bestnite/sub2sing-box) | 将节点和订阅转换为 sing-box 配置 | Go | 168 |
 
 ### JavaScript
@@ -247,23 +249,23 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | JavaScript | 123.2k |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | JavaScript | 80.2k |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | JavaScript | 126.5k |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | JavaScript | 82.9k |
 | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | SVG icons for popular brands | JavaScript | 26.3k |
-| [timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs) | 中文独立博客列表 | JavaScript | 24.6k |
-| [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | An all-in-one email service platform powered by Cloudflare  \| 基于 Cloudflare 的一站式邮箱服务平台  \| Cloudflare Email 邮箱 Mail | JavaScript | 16.7k |
-| [fmhy/edit](https://github.com/fmhy/edit) | Make changes to FMHY | JavaScript | 13.0k |
+| [timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs) | 中文独立博客列表 | JavaScript | 24.7k |
+| [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | An all-in-one email service platform powered by Cloudflare  \| 基于 Cloudflare 的一站式邮箱服务平台  \| Cloudflare Email 邮箱 Mail | JavaScript | 16.8k |
+| [fmhy/edit](https://github.com/fmhy/edit) | Make changes to FMHY | JavaScript | 13.1k |
 | [bytedance/xgplayer](https://github.com/bytedance/xgplayer) | A HTML5 video player with a parser that saves traffic | JavaScript | 9.3k |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | Acode - powerful text/code editor for android/ios | JavaScript | 8.0k |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | Acode - powerful text/code editor for android/ios | JavaScript | 8.1k |
 | [kenzok8/openwrt-packages](https://github.com/kenzok8/openwrt-packages) | openwrt常用软件包 | JavaScript | 7.2k |
-| [hafrey1/LunaTV-config](https://github.com/hafrey1/LunaTV-config) | MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！ | JavaScript | 4.6k |
+| [hafrey1/LunaTV-config](https://github.com/hafrey1/LunaTV-config) | MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！ | JavaScript | 4.7k |
 | [zhw2590582/ArtPlayer](https://github.com/zhw2590582/ArtPlayer) | :art: ArtPlayer.js is a modern and full featured HTML5 video player | JavaScript | 4.2k |
 | [WordPress/agent-skills](https://github.com/WordPress/agent-skills) | Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices | JavaScript | 2.4k |
 | [x-dr/telegraph-Image](https://github.com/x-dr/telegraph-Image) |  | JavaScript | 1.6k |
 | [frankiejun/wxpush](https://github.com/frankiejun/wxpush) | 一个极简且免费的微信消息推送服务 | JavaScript | 1.3k |
-| [kenzok8/openwrt-daede](https://github.com/kenzok8/openwrt-daede) | 一个基于 eBPF 的高性能透明代理，luci用于 dae 和 daed 透明代理后端。 | JavaScript | 721 |
-| [gooking/visitingCard](https://github.com/gooking/visitingCard) | 微信小程序开发的电子名片应用，抛砖引玉，欢迎大家一起来维护，贡献代码 | JavaScript | 334 |
-| [adminouyang/231006](https://github.com/adminouyang/231006) | 主要搜集tvbox配置文件 | JavaScript | 261 |
+| [kenzok8/openwrt-daede](https://github.com/kenzok8/openwrt-daede) | 一个基于 eBPF 的高性能透明代理，luci用于 dae 和 daed 透明代理后端。 | JavaScript | 723 |
+| [gooking/visitingCard](https://github.com/gooking/visitingCard) | 微信小程序开发的电子名片应用，抛砖引玉，欢迎大家一起来维护，贡献代码 | JavaScript | 335 |
+| [adminouyang/231006](https://github.com/adminouyang/231006) | 主要搜集tvbox配置文件 | JavaScript | 263 |
 | [numakkiyu/NeteaseMiniPlayer](https://github.com/numakkiyu/NeteaseMiniPlayer) | [Deprecated] NeteaseMiniPlayer v2 is no longer maintained. Please migrate to NeteaseMiniPlayer_v3. | JavaScript | 61 |
 | [Mabbs/mabbs.github.io](https://github.com/Mabbs/mabbs.github.io) | Mayx's Home Page | JavaScript | 52 |
 | [sirvffg/AuroraPlayer](https://github.com/sirvffg/AuroraPlayer) | 一个轻量级、功能丰富的网页音乐播放器-可以引入到网站,博客等 基于 NeteaseMiniPlayer v2 进行修改开发。 | JavaScript | 1 |
@@ -274,25 +276,25 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 502.1k |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | Python | 146.7k |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 | Python | 88.2k |
-| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 小红书笔记 \| 评论爬虫、抖音视频 \| 评论爬虫、快手视频 \| 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  \| 知乎问答文章｜评论爬虫 | Python | 72.0k |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | Python | 60.3k |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. | Python | 39.3k |
-| [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | Python | 30.0k |
-| [Guovin/iptv-api](https://github.com/Guovin/iptv-api) | ⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署 | Python | 26.4k |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. | Python | 21.5k |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 503.4k |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | Python | 148.1k |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 | Python | 89.1k |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | Python | 61.0k |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. | Python | 39.9k |
+| [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | Python | 30.1k |
+| [Guovin/iptv-api](https://github.com/Guovin/iptv-api) | ⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署 | Python | 26.5k |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. | Python | 21.6k |
 | [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | NAS媒体库自动化管理工具 | Python | 12.2k |
-| [guchangan1/All-Defense-Tool](https://github.com/guchangan1/All-Defense-Tool) | 本项目集成了全网优秀的攻防武器工具项目，包含自动化利用，子域名、目录扫描、端口扫描等信息收集工具，各大中间件、cms、OA漏洞利用工具，爆破工具、内网横向、免杀、社工钓鱼以及应急响应、甲方安全资料等其他安全攻防资料。 | Python | 8.3k |
+| [guchangan1/All-Defense-Tool](https://github.com/guchangan1/All-Defense-Tool) | 本项目集成了全网优秀的攻防武器工具项目，包含自动化利用，子域名、目录扫描、端口扫描等信息收集工具，各大中间件、cms、OA漏洞利用工具，爆破工具、内网横向、免杀、社工钓鱼以及应急响应、甲方安全资料等其他安全攻防资料。 | Python | 8.4k |
 | [kangvcar/InfoSpider](https://github.com/kangvcar/InfoSpider) | INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在安全快捷的帮助用户拿回自己的数据，工具代码开源，流程透明。支持数据源包括GitHub、QQ邮箱、网易邮箱、阿里邮箱、新浪邮箱、Hotmail邮箱、Outlook邮箱、京东、淘宝、支付宝、中国移动、中国联通、中国电信、知乎、哔哩哔哩、网易云音乐、QQ好友、QQ群、生成朋友圈相册、浏览器浏览历史、12306、博客园、CSDN博客、开源中国博客、简书。 | Python | 8.3k |
 | [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again. | Python | 8.2k |
+| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 | Python | 7.5k |
 | [cv-cat/DouYin_Spider](https://github.com/cv-cat/DouYin_Spider) | 抖音逆向，抖音爬虫，抖音全部api、私信、直播间监听 | Python | 3.8k |
 | [xushier/HD-Icons](https://github.com/xushier/HD-Icons) | 高清仪表盘图标（1024x1024 分辨率） | Python | 1.9k |
 | [Supprise0901/TVBox_live](https://github.com/Supprise0901/TVBox_live) | 直播源检索、测速、优选 | Python | 1.1k |
 | [TeamPGM/PagerMaid-Pyro](https://github.com/TeamPGM/PagerMaid-Pyro) | Advanced Multi-Featured Telegram UserBot by pyrogram. | Python | 817 |
-| [zhiyiYo/PyQt-Frameless-Window](https://github.com/zhiyiYo/PyQt-Frameless-Window) | A cross-platform frameless window based on PyQt/PySide, support Win32, Linux and macOS. | Python | 770 |
-| [SideCloudGroup/BetterForward](https://github.com/SideCloudGroup/BetterForward) | Designed for better message forwarding in Telegram. | Python | 740 |
+| [zhiyiYo/PyQt-Frameless-Window](https://github.com/zhiyiYo/PyQt-Frameless-Window) | A cross-platform frameless window based on PyQt/PySide, support Win32, Linux and macOS. | Python | 769 |
+| [SideCloudGroup/BetterForward](https://github.com/SideCloudGroup/BetterForward) | Designed for better message forwarding in Telegram. | Python | 744 |
 | [MiHaKun/Telegram-interactive-bot](https://github.com/MiHaKun/Telegram-interactive-bot) | Telegram(电报/纸飞机)的开源双向机器人（客服机器人？）。避免垃圾信息；让被限制的客户可以顺利联系到你；支持后台分组，算是一个简易的CRM系统。Open-source interactive bot on Telegram. Avoid spam messages; allow restricted customers to contact you smoothly.Simple CRM system. | Python | 369 |
 
 ### Kotlin
@@ -301,25 +303,25 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [android/skills](https://github.com/android/skills) |  | Kotlin | 10.8k |
+| [android/skills](https://github.com/android/skills) |  | Kotlin | 10.9k |
 | [JetBrains/koog](https://github.com/JetBrains/koog) | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | Kotlin | 4.7k |
-| [LSPosed/LSPrivilege](https://github.com/LSPosed/LSPrivilege) |  | Kotlin | 3.4k |
-| [Mangi-11/Eta](https://github.com/Mangi-11/Eta) | System-level Android AI Agent with direct OS access. \| Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据 | Kotlin | 3.3k |
-| [roro2239/Stellar](https://github.com/roro2239/Stellar) | Another Shizuku impl | Kotlin | 2.0k |
-| [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | 安卓 TV 红果短剧客户端 | Kotlin | 2.0k |
-| [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) | A UI library for Compose Multiplatform | Kotlin | 1.8k |
-| [GlassHaven/Haven](https://github.com/GlassHaven/Haven) | Free SSH, VNC, RDP & SFTP client for Android | Kotlin | 1.5k |
+| [LSPosed/LSPrivilege](https://github.com/LSPosed/LSPrivilege) |  | Kotlin | 3.5k |
+| [Mangi-11/Eta](https://github.com/Mangi-11/Eta) | System-level Android AI Agent with direct OS access. \| Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据 | Kotlin | 3.4k |
+| [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | 安卓 TV 红果短剧客户端 | Kotlin | 2.3k |
+| [roro2239/Stellar](https://github.com/roro2239/Stellar) | Another Shizuku impl | Kotlin | 2.1k |
+| [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) | A UI library for Compose Multiplatform | Kotlin | 1.9k |
+| [GlassHaven/Haven](https://github.com/GlassHaven/Haven) | Free SSH, VNC, RDP & SFTP client for Android | Kotlin | 1.6k |
 | [yausername/youtubedl-android](https://github.com/yausername/youtubedl-android) | youtube-dl for android | Kotlin | 1.4k |
 | [mozilla/rust-android-gradle](https://github.com/mozilla/rust-android-gradle) |  | Kotlin | 1.3k |
 | [starifly/NekoBoxForAndroid](https://github.com/starifly/NekoBoxForAndroid) | NekoBoxF(ork) for Android / sing-box / universal proxy toolchain for Android | Kotlin | 1.2k |
 | [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | A collection of AI agent skills useful for projects using Kotlin language | Shell | 1.2k |
 | [terrakok/Compose-Multiplatform-Wizard](https://github.com/terrakok/Compose-Multiplatform-Wizard) | Compose Multiplatform Wizard | Kotlin | 712 |
-| [microsoft/fluentui-android](https://github.com/microsoft/fluentui-android) |  | Kotlin | 689 |
-| [ItosEO/COUI-Kit](https://github.com/ItosEO/COUI-Kit) | 使用 Compose 复刻和优化 ColorOS 17 UI 风格 | Kotlin | 193 |
-| [suqi8/coui](https://github.com/suqi8/coui) | A UI library for Compose MultiPlatform | Kotlin | 131 |
-| [flyfishxu/Kadb](https://github.com/flyfishxu/Kadb) | A Kotlin Multiplatform library to connect Android devices directly without ADB binary file. | Kotlin | 122 |
+| [microsoft/fluentui-android](https://github.com/microsoft/fluentui-android) |  | Kotlin | 690 |
+| [ItosEO/COUI-Kit](https://github.com/ItosEO/COUI-Kit) | 使用 Compose 复刻和优化 ColorOS 17 UI 风格 | Kotlin | 216 |
+| [suqi8/coui](https://github.com/suqi8/coui) | A UI library for Compose MultiPlatform | Kotlin | 147 |
+| [flyfishxu/Kadb](https://github.com/flyfishxu/Kadb) | A Kotlin Multiplatform library to connect Android devices directly without ADB binary file. | Kotlin | 127 |
 | [D10NGYANG/DLJetpackComposeUtil](https://github.com/D10NGYANG/DLJetpackComposeUtil) | 基于 Compose Multiplatform 开发的 Vant 风格 UI 组件库，支持 Android、iOS 和 Web(WasmJs) 平台。 | Kotlin | 49 |
-| [Albermonte/android-skills](https://github.com/Albermonte/android-skills) |  | Kotlin | 11 |
+| [Albermonte/android-skills](https://github.com/Albermonte/android-skills) |  | Kotlin | 10 |
 
 ### PHP
 
@@ -345,15 +347,15 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) | Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems | Dart | 14.5k |
-| [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox) | Another Better Network Toolbox | Dart | 5.3k |
+| [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) | Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems | Dart | 14.6k |
+| [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox) | Another Better Network Toolbox | Dart | 5.5k |
 | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) |  | Dart | 3.2k |
 | [flutter/ai](https://github.com/flutter/ai) |  | Dart | 299 |
 | [lportals/portal_labs](https://github.com/lportals/portal_labs) | A curated collection of +50 premium, highly customizable Flutter UI interactions and widgets built with Flutter animations. | Dart | 201 |
 | [lofidesigner/hux](https://github.com/lofidesigner/hux) | an open-source state of the art UI library for Flutter 💙 | Dart | 94 |
-| [ChuxinNeko/flutter_miuix](https://github.com/ChuxinNeko/flutter_miuix) | 适用于Flutter的HyperOS风格组件库 | Dart | 76 |
+| [ChuxinNeko/flutter_miuix](https://github.com/ChuxinNeko/flutter_miuix) | 适用于Flutter的HyperOS风格组件库 | Dart | 81 |
 | [monkeyWie/dart_ipc](https://github.com/monkeyWie/dart_ipc) | A cross-platform Inter-Process Communication (IPC) library for Dart. | Dart | 10 |
-| [codenameakshay/beui](https://github.com/codenameakshay/beui) |  | Dart | 4 |
+| [codenameakshay/beui](https://github.com/codenameakshay/beui) |  | Dart | 3 |
 
 ### Linux
 
@@ -361,14 +363,14 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | Python | 119.4k |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | Python | 121.7k |
 | [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub. | — | 48.6k |
 | [ish-app/ish](https://github.com/ish-app/ish) | Linux shell for iOS | C | 20.8k |
-| [bin456789/reinstall](https://github.com/bin456789/reinstall) | 一键DD/重装脚本 (One-click reinstall OS on VPS) | Shell | 14.3k |
+| [bin456789/reinstall](https://github.com/bin456789/reinstall) | 一键DD/重装脚本 (One-click reinstall OS on VPS) | Shell | 14.4k |
 | [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) | Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. | Jinja | 12.8k |
 | [mmulet/term.everything](https://github.com/mmulet/term.everything) | Run any GUI app in the terminal❗ | Go | 8.1k |
 | [SuperManito/LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) | GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本 | Shell | 7.9k |
-| [ExTV/Podroid](https://github.com/ExTV/Podroid) | A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps. | Kotlin | 3.9k |
+| [ExTV/Podroid](https://github.com/ExTV/Podroid) | A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps. | Kotlin | 4.0k |
 | [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) | Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP. | TypeScript | 3.4k |
 
 ### React
@@ -377,15 +379,15 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 156.1k |
-| [vercel/ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents | TypeScript | 28.3k |
-| [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume) | free online AI resume editor，the only official website is  https://magicv.art | TypeScript | 11.6k |
-| [xanderfrangos/twinkle-tray](https://github.com/xanderfrangos/twinkle-tray) | Easily manage the brightness of your monitors in Windows from the system tray | JavaScript | 9.4k |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 160.1k |
+| [vercel/ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents | TypeScript | 28.4k |
+| [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume) | free online AI resume editor，the only official website is  https://magicv.art | TypeScript | 11.7k |
+| [xanderfrangos/twinkle-tray](https://github.com/xanderfrangos/twinkle-tray) | Easily manage the brightness of your monitors in Windows from the system tray | JavaScript | 9.5k |
 | [gitalk/gitalk](https://github.com/gitalk/gitalk) | Gitalk — a comment component based on GitHub Discussions (current, 2.x). The GitHub Issues based 1.x line is end-of-life. | TypeScript | 7.2k |
 | [code-hike/codehike](https://github.com/code-hike/codehike) | Build rich content websites with Markdown and React | TypeScript | 5.4k |
-| [guokaigdg/animal-island-ui](https://github.com/guokaigdg/animal-island-ui) | A Kawaii React UI component library  一个可爱的 React UI  组件库 | TypeScript | 5.2k |
+| [guokaigdg/animal-island-ui](https://github.com/guokaigdg/animal-island-ui) | A Kawaii React UI component library \| Vibe-coding friendly 一个可爱的 React UI 组件库 \| vibecoding 友好 | TypeScript | 5.3k |
 | [stripe-samples/checkout-one-time-payments](https://github.com/stripe-samples/checkout-one-time-payments) | Use Checkout to quickly collect one-time payments. | CSS | 1.1k |
-| [Alice39s/kuma-mieru](https://github.com/Alice39s/kuma-mieru) | A 3rd-party Uptime Kuma monitoring dashboard built on Next.js 16, TypeScript and Recharts. | TypeScript | 828 |
+| [Alice39s/kuma-mieru](https://github.com/Alice39s/kuma-mieru) | A 3rd-party Uptime Kuma monitoring dashboard built on Next.js 16, TypeScript and Recharts. | TypeScript | 830 |
 
 ### Shell
 
@@ -393,13 +395,13 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Shell | 335.8k |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | Shell | 341.5k |
 | [kiddin9/Kwrt](https://github.com/kiddin9/Kwrt) | openwrt 软路由固件 | Shell | 9.1k |
 | [spiritLHLS/ecs](https://github.com/spiritLHLS/ecs) | VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now recommend the Go version (zero external dependencies): https://github.com/oneclickvirt/ecs | Shell | 7.4k |
 | [leitbogioro/Tools](https://github.com/leitbogioro/Tools) | Something about tools | Shell | 3.9k |
 | [1995chen/dnf](https://github.com/1995chen/dnf) |  | Shell | 2.4k |
-| [actionbook/rust-skills](https://github.com/actionbook/rust-skills) | Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing | Shell | 1.6k |
 | [hamen/material-3-skill](https://github.com/hamen/material-3-skill) | Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit | Shell | 1.6k |
+| [actionbook/rust-skills](https://github.com/actionbook/rust-skills) | Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing | Shell | 1.6k |
 | [cmj2002/warp-docker](https://github.com/cmj2002/warp-docker) | Run Cloudflare WARP in Docker. | Shell | 1.1k |
 
 ### C#
@@ -409,7 +411,7 @@
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
 | [lepoco/wpfui](https://github.com/lepoco/wpfui) | WPF UI provides the Fluent experience in your known and loved WPF framework. Intuitive design, themes, navigation and new immersive controls. All natively and effortlessly. | C# | 9.8k |
-| [RayWangQvQ/BiliBiliToolPro](https://github.com/RayWangQvQ/BiliBiliToolPro) | B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部署方式。全面拥抱AI。敏感肌也能用。 | C# | 9.2k |
+| [RayWangQvQ/BiliBiliToolPro](https://github.com/RayWangQvQ/BiliBiliToolPro) | B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部署方式。全面拥抱AI。敏感肌也能用。 | C# | 9.3k |
 | [Justsenger/ExHyperV](https://github.com/Justsenger/ExHyperV) | The Excalibur of Hyper-V / Hyper-V 神器 | C# | 4.9k |
 | [Fody/Costura](https://github.com/Fody/Costura) | Embed references as resources | C# | 2.5k |
 | [cschneegans/unattend-generator](https://github.com/cschneegans/unattend-generator) | .NET Core library to create highly customized autounattend.xml files | C# | 2.4k |
@@ -425,7 +427,7 @@
 | [saicaca/fuwari](https://github.com/saicaca/fuwari) | ✨A static blog template built with Astro. | Astro | 5.2k |
 | [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 🍀Firefly, fresh and aesthetic Astro blog theme template. | Astro | 2.5k |
 | [ricocc/public-portfolio-site](https://github.com/ricocc/public-portfolio-site) | Designer Portfolio&Blog Template | Astro | 304 |
-| [WhitePaper233/yukina](https://github.com/WhitePaper233/yukina) | Simple and Elegant Astro Blog Template. | Astro | 286 |
+| [WhitePaper233/yukina](https://github.com/WhitePaper233/yukina) | Simple and Elegant Astro Blog Template. | Astro | 288 |
 | [haruki-nikaidou/koibumi-blog](https://github.com/haruki-nikaidou/koibumi-blog) | A astro blog template with koibumi design system | Astro | 40 |
 | [onexru/Fuwari-for-TR0-Blog](https://github.com/onexru/Fuwari-for-TR0-Blog) | 雾创岛博客程序 | Astro | 24 |
 
@@ -436,11 +438,11 @@
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
 | [rizinorg/cutter](https://github.com/rizinorg/cutter) | Free and Open Source Reverse Engineering Platform powered by rizin | C++ | 20.3k |
-| [amnezia-vpn/amnezia-client](https://github.com/amnezia-vpn/amnezia-client) | Amnezia VPN Client (Desktop+Mobile) | C++ | 16.2k |
+| [amnezia-vpn/amnezia-client](https://github.com/amnezia-vpn/amnezia-client) | Amnezia VPN Client (Desktop+Mobile) | C++ | 16.3k |
 | [lynx-family/lynx](https://github.com/lynx-family/lynx) | Empower the Web community and invite more to build across platforms. | C++ | 15.3k |
 | [meta/redex](https://github.com/meta/redex) | A bytecode optimizer for Android apps | C++ | 6.3k |
 | [gcarmix/HexWalk](https://github.com/gcarmix/HexWalk) | Hex Viewer/Editor/Analyzer compatible with Linux/Windows/MacOS | C++ | 1.0k |
-| [ghboke/core-ui](https://github.com/ghboke/core-ui) | Direct2D hardware-accelerated rendering, Fluent 2 design system, 29+ built-in controls, declarative .ui markup, and a pure C API — all in a single DLL. | C++ | 437 |
+| [ghboke/core-ui](https://github.com/ghboke/core-ui) | Direct2D hardware-accelerated rendering, Fluent 2 design system, 29+ built-in controls, declarative .ui markup, and a pure C API — all in a single DLL. | C++ | 440 |
 
 ### HTML
 
@@ -448,7 +450,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | HTML | 144.5k |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | HTML | 145.0k |
 | [Tencent/weui](https://github.com/Tencent/weui) | A UI library by WeChat official design team, includes the most useful widgets/modules in mobile web applications. | HTML | 27.4k |
 | [travellings-link/travellings](https://github.com/travellings-link/travellings) | 「开往 Travellings」是一个友链接力项目，旨在通过网络跳转的方式将流量引入那些鲜为人知的独立站点。 每当用户访问加入该项目的网页时，点击该网页上的“开往”按钮将随机跳转到另一个加入该项目的网页。 | HTML | 1.6k |
 | [AirboZH/halo-theme-chirpy](https://github.com/AirboZH/halo-theme-chirpy) | 一个Halo生态，简约且功能丰富的技术博客主题。A minimal, responsive and feature-rich Halo theme for technical writing. | HTML | 143 |
@@ -461,7 +463,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [immortalwrt/immortalwrt](https://github.com/immortalwrt/immortalwrt) | An opensource OpenWrt variant for mainland China users. | C | 12.0k |
+| [immortalwrt/immortalwrt](https://github.com/immortalwrt/immortalwrt) | An opensource OpenWrt variant for mainland China users. | C | 12.1k |
 | [xufuji456/FFmpegAndroid](https://github.com/xufuji456/FFmpegAndroid) | FFmpeg实现视频裁剪、水印、转码、编解码、转Gif动图；FFmpeg本地推流、H264与RTMP实时推流直播；OpenGL滤镜特效，视频拍摄。音视频学习路线，音视频知识总结、流媒体协议 | C | 5.9k |
 | [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag) |  | C | 5.4k |
 | [webserver-llc/angie](https://github.com/webserver-llc/angie) | Angie - drop-in replacement for nginx | C | 2.6k |
@@ -475,8 +477,8 @@
 | --- | --- | --- | ---: |
 | [duobaseio/forui](https://github.com/duobaseio/forui) | Duobase's Flutter UI library | Dart | 2.5k |
 | [rydmike/flex_color_scheme](https://github.com/rydmike/flex_color_scheme) | A Flutter package to make and use beautiful color scheme based themes. | Dart | 1.2k |
-| [sdegenaar/liquid_glass_widgets](https://github.com/sdegenaar/liquid_glass_widgets) | Flutter UI kit implementing Apple's iOS 26/27 Liquid Glass design language - a comprehensive glass widget library with real shader-based blur, physics-driven jelly animations, and dynamic lighting. Works on every platform out of the box. | Dart | 899 |
-| [larryaasen/upgrader](https://github.com/larryaasen/upgrader) | A Flutter package for prompting users to upgrade when there is a newer version of the app in the store. | Dart | 644 |
+| [sdegenaar/liquid_glass_widgets](https://github.com/sdegenaar/liquid_glass_widgets) | Flutter UI kit implementing Apple's iOS 26/27 Liquid Glass design language - a comprehensive glass widget library with real shader-based blur, physics-driven jelly animations, and dynamic lighting. Works on every platform out of the box. | Dart | 928 |
+| [larryaasen/upgrader](https://github.com/larryaasen/upgrader) | A Flutter package for prompting users to upgrade when there is a newer version of the app in the store. | Dart | 643 |
 | [codenameakshay/ai_sdk_dart](https://github.com/codenameakshay/ai_sdk_dart) | Dart/Flutter port of Vercel AI SDK v6 — provider-agnostic text generation, streaming, structured output, tools, embeddings, image gen, speech, MCP, and Flutter UI controllers | Dart | 4 |
 
 ### Hacktoberfest
@@ -485,7 +487,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | TypeScript | 97.7k |
+| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | TypeScript | 98.3k |
 | [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) | Proxy server to bypass Cloudflare protection | Python | 16.4k |
 | [MaterialDesignInXAML/MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) | Google's Material Design in XAML & WPF, for C# & VB.Net. | C# | 16.3k |
 | [edent/SuperTinyIcons](https://github.com/edent/SuperTinyIcons) | Under 1KB each! Super Tiny Icons are miniscule SVG versions of your favourite website and app logos | Python | 15.4k |
@@ -497,9 +499,19 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | CSS | 63.2k |
-| [yunyoo-opensource/idcsmart-yunyoo-cart](https://github.com/yunyoo-opensource/idcsmart-yunyoo-cart) | YUNYOO Themes is a theme template based on the IdcsmartFinance system. It features an intuitive and clean interface design, ensuring a smooth user experience while maintaining simplicity.   YUNYOO Themes 是一款基于魔方财务系统的主题模板。拥有直观简洁的界面设计，在简洁的同时保持顺畅的使用体验。 | CSS | 84 |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | CSS | 68.0k |
+| [yunyoo-opensource/idcsmart-yunyoo-cart](https://github.com/yunyoo-opensource/idcsmart-yunyoo-cart) | YUNYOO Themes is a theme template based on the IdcsmartFinance system. It features an intuitive and clean interface design, ensuring a smooth user experience while maintaining simplicity.   YUNYOO Themes 是一款基于魔方财务系统的主题模板。拥有直观简洁的界面设计，在简洁的同时保持顺畅的使用体验。 | CSS | 83 |
 | [Master08s/looks-blog](https://github.com/Master08s/looks-blog) | 让写作回归本质，用 GitHub Issues 构建你的个人博客 | CSS | 10 |
+
+### PowerShell
+
+<a id="sky22333-powershell"></a>
+
+| 仓库 | 简介 | 语言 | ★ |
+| --- | --- | --- | ---: |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 | PowerShell | 45.9k |
+| [microsoft/WindowsDeveloperConfig](https://github.com/microsoft/WindowsDeveloperConfig) | Automate the setup and configuration of your Windows development environment. | PowerShell | 3.6k |
+| [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop) | Install Linux next to Windows without a USB stick | PowerShell | 2.2k |
 
 ### Windows
 
@@ -507,9 +519,9 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 141.6k |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 141.9k |
 | [Z-Siqi/Clash-for-Windows_Chinese](https://github.com/Z-Siqi/Clash-for-Windows_Chinese) | Clash for Windows 的前汉化版. 现在提供 Clash for Windows 的改进版本, 这包括 Mihomo 核心替换, AnyTLS 等现代协议兼容 | JavaScript | 28.7k |
-| [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | A lightweight utility that makes the Windows taskbar translucent/transparent. | C++ | 21.0k |
+| [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | A lightweight utility that makes the Windows taskbar translucent/transparent. | C++ | 21.1k |
 
 ### Zig
 
@@ -518,8 +530,8 @@
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
 | [vercel-labs/native](https://github.com/vercel-labs/native) | Toolkit for building native desktop apps | Zig | 7.9k |
-| [marlersoft/zigwin32](https://github.com/marlersoft/zigwin32) | Zig bindings for Win32 generated by https://github.com/marlersoft/zigwin32gen | Zig | 461 |
-| [marlersoft/zigwin32gen](https://github.com/marlersoft/zigwin32gen) | Generates Complete Zig bindings for Win32.  See https://github.com/marlersoft/zigwin32 for the bindings themselves. | Zig | 199 |
+| [marlersoft/zigwin32](https://github.com/marlersoft/zigwin32) | Zig bindings for Win32 generated by https://github.com/marlersoft/zigwin32gen | Zig | 463 |
+| [marlersoft/zigwin32gen](https://github.com/marlersoft/zigwin32gen) | Generates Complete Zig bindings for Win32.  See https://github.com/marlersoft/zigwin32 for the bindings themselves. | Zig | 200 |
 
 ### Docker
 
@@ -529,15 +541,6 @@
 | --- | --- | --- | ---: |
 | [google/go-containerregistry](https://github.com/google/go-containerregistry) | Go library and CLIs for working with container registries | Go | 4.2k |
 | [wukongdaily/ImmortalWrt-ImageBuilder](https://github.com/wukongdaily/ImmortalWrt-ImageBuilder) | 它是一个工作流。可快速构建 可选docker、可选1G~4G固件大小的 immortalWrt。它相当于一个云端的ImageBuilder,属于构建的范畴,不算是编译。目前也支持第三方插件的按需集成。 | Shell | 2.8k |
-
-### PowerShell
-
-<a id="sky22333-powershell"></a>
-
-| 仓库 | 简介 | 语言 | ★ |
-| --- | --- | --- | ---: |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 | PowerShell | 45.5k |
-| [microsoft/WindowsDeveloperConfig](https://github.com/microsoft/WindowsDeveloperConfig) | Automate the setup and configuration of your Windows development environment. | PowerShell | 3.6k |
 
 ### Vue
 
@@ -554,7 +557,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [wfql1024/MultiWeChatManager](https://github.com/wfql1024/MultiWeChatManager) | 懒得点？懒得扫码？那就交给它！🛠️  这是一款能管理微信、企业微信、QQ等平台多开及免扫码登录的自动化管理工具，支持 多号一键登录、全局多开、自启动登录、防撤回 等功能，是让你省心的好工具！🚀 | Java | 572 |
+| [wfql1024/MultiWeChatManager](https://github.com/wfql1024/MultiWeChatManager) | 懒得点？懒得扫码？那就交给它！🛠️  这是一款能管理微信、企业微信、QQ等平台多开及免扫码登录的自动化管理工具，支持 多号一键登录、全局多开、自启动登录、防撤回 等功能，是让你省心的好工具！🚀 | Java | 574 |
 
 ### Markdown
 
@@ -562,7 +565,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 61.3k |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. | Markdown | 63.3k |
 
 ### Objective-C
 
@@ -578,7 +581,7 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [imputnet/cobalt](https://github.com/imputnet/cobalt) | best way to save what you love | Svelte | 47.6k |
+| [imputnet/cobalt](https://github.com/imputnet/cobalt) | best way to save what you love | Svelte | 47.8k |
 
 ### 其他
 
@@ -586,14 +589,16 @@
 
 | 仓库 | 简介 | 语言 | ★ |
 | --- | --- | --- | ---: |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | — | 129.8k |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers. | — | 98.7k |
-| [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | — | 62.4k |
-| [j4Uq/TVBoxOSC](https://github.com/j4Uq/TVBoxOSC) |  | — | 18.5k |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | — | 136.1k |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers. | — | 98.9k |
+| [NanmiCoder/MediaCrawler ⌁](https://github.com/NanmiCoder/MediaCrawler) | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. | — | 72.1k |
+| [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | — | 62.6k |
+| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | — | 29.5k |
+| [j4Uq/TVBoxOSC](https://github.com/j4Uq/TVBoxOSC) |  | — | 18.6k |
 | [Wechat-ggGitHub/Awesome-GitHub-Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo) | 收集整理 GitHub 上高质量、有趣的开源项目。 | — | 17.5k |
 | [fangzesheng/free-api](https://github.com/fangzesheng/free-api) | 收集免费的接口服务,做一个api的搬运工 | — | 16.3k |
 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) | ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources. | — | 15.7k |
-| [FongMi/Release](https://github.com/FongMi/Release) |  | — | 7.8k |
+| [FongMi/Release](https://github.com/FongMi/Release) |  | — | 7.9k |
 | [RipplePiam/MobaXterm-Chinese-Simplified](https://github.com/RipplePiam/MobaXterm-Chinese-Simplified) | MobaXterm 简体中文汉化版🌏🖥🖥🖥 【💌慢工精心制作，"提示"也汉化💻】 【😍控件布局精细调整】 | — | 7.4k |
 | [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) | Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Features&Toolkit | — | 5.2k |
 | [opsre/Thanks-Mirror](https://github.com/opsre/Thanks-Mirror) | 整理记录各个包管理器，系统镜像，以及常用软件的好用镜像，Thanks Mirror。     走过路过，如觉不错，麻烦点个赞👆🌟 | — | 3.1k |
